@@ -37,7 +37,7 @@ public abstract class RenderTargetMixin implements RenderTargetExtension {
     @Override
     @Unique
     public void vivecraft$setStencil(boolean stencil) {
-        this.vivecraft$stencil = stencil;
+        this.vivecraft$stencil = false;
     }
 
     @Override
